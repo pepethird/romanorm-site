@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What He Left | A short retro horror game by Roma Norm</title>
+<meta name="description" content="3:03 AM. A stranger knocks and offers you a game. Step away from the door, and he changes one thing in your apartment. Coming soon to Steam.">
+<meta name="theme-color" content="#05060f">
+<link rel="canonical" href="https://romanorm.com/what-he-left/">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What He Left">
+<meta property="og:description" content="Step away from the door, and he changes one thing in your apartment. Can you find it?">
+<meta property="og:url" content="https://romanorm.com/what-he-left/">
+<meta property="og:image" content="https://romanorm.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../font/whl.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="game" data-title="title">
+<a class="home" href="../">← Roma Norm</a>
+<select id="lang" aria-label="Language"></select>
+<header class="door">
+  <div class="door-in">
+    <div class="peep"><img src="../img/peephole.webp" width="900" height="900" alt="View through a brass door peephole. A hooded figure with no face stands in the stairwell."></div>
+    <div class="intro">
+      <h1><img src="../img/logo.webp" width="810" height="351" alt="What He Left"></h1>
+      <p class="him" data-t="l1">“Step away from the door, and I'll change one thing in your apartment.”</p>
+      <p class="him" data-t="l2">“Then find it.”</p>
+      <div class="acts">
+        <a class="btn" href="#play" data-t="cta">Step away</a>
+        <span class="soon" data-steam data-t="soon">Coming soon to Steam</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="play" class="play" aria-label="Find what he changed">
+  <p class="say" id="say" role="status" aria-live="polite">This is your living room. Remember it.</p>
+  <div class="room" id="room">
+    <img id="pic" src="../img/r1a.webp" width="1280" height="720" alt="A dark apartment at night">
+    <span class="mark" id="mark" hidden></span>
+    <div class="dark" id="dark" aria-hidden="true"><span data-t="am">3:03 AM</span></div>
+  </div>
+  <div class="bar">
+    <button class="btn" id="go" type="button">Step away from the door</button>
+    <button class="quiet" id="hint" type="button" hidden>Show me</button>
+    <span class="time" id="time" hidden></span>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h2 data-t="h1">Seven nights. He comes back every night.</h2>
+    <p data-t="p1">Some nights it's obvious. Other nights you walk the same room five times and swear nothing has moved. All you have is a clock and your own memory.</p>
+    <p data-t="p2">He asks questions. Answer however you like. He remembers every answer, and on the last night they decide what you can still choose.</p>
+  </div>
+  <dl>
+    <div><dt data-t="d1">Genre</dt><dd data-t="e1">First-person retro horror</dd></div>
+    <div><dt data-t="d2">Length</dt><dd data-t="e2">About 1.5 hours</dd></div>
+    <div><dt data-t="d3">Inside</dt><dd data-t="e3">7 nights, 6 endings, 33 achievements</dd></div>
+    <div><dt data-t="d4">Platform</dt><dd data-t="e4">Steam, coming soon</dd></div>
+    <div><dt data-t="d5">Heads up</dt><dd data-t="e5">Jumpscares, some blood, a gun, flickering lights</dd></div>
+  </dl>
+</section>
+
+<section class="shots" aria-label="Screenshots">
+  <figure class="wide"><img loading="lazy" src="../img/s_tisha.webp" width="1280" height="720" alt="Tisha, a black cat with yellow eyes, sitting in a dark kitchen"><figcaption data-t="s1">Tisha. The man at the door knows his name. You never told him.</figcaption></figure>
+  <figure><img loading="lazy" src="../img/s_die_search.webp" width="1280" height="720" alt="The word DIE on a wooden wall next to a bookshelf"><figcaption data-t="s2">He leaves notes.</figcaption></figure>
+  <figure><img loading="lazy" src="../img/s_tv.webp" width="1280" height="720" alt="The cat watching static on an old TV"><figcaption data-t="s3">Something is on TV at 3 AM.</figcaption></figure>
+  <figure><img loading="lazy" src="../img/s_kiko_inferno.webp" width="1280" height="720" alt="Angry Kiko, a maze arcade game inside the game"><figcaption data-t="s4">Angry Kiko, for when you'd rather not think about the door.</figcaption></figure>
+</section>
+
+<section class="dev">
+  <div>
+    <h2 data-t="h2">Streamers and video makers</h2>
+    <p data-t="p3">Stream it, record it, monetize it. No need to ask. If you want a key, write to me from the email shown on your channel.</p>
+    <a class="mail" href="mailto:roma@romanorm.com">roma@romanorm.com</a>
+  </div>
+  <nav data-social aria-label="Social links"></nav>
+</section>
+</main>
+<footer><p>© 2026 Roma Norm</p></footer>
+<script src="../lang_data.js"></script>
+<script src="../site.js"></script>
+<script src="../game.js"></script>
+</body>
+</html>
