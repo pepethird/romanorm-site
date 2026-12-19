@@ -6,7 +6,6 @@ const TEXT = {
   "l2": "“Then find it.”",
   "cta": "Step away",
   "soon": "Coming soon to Steam",
-  "wish": "Wishlist on Steam",
   "look1": "This is your living room. Remember it.",
   "look2": "Same apartment, other side. Remember it.",
   "look3": "The bedroom. This one is harder.",
@@ -48,7 +47,9 @@ const TEXT = {
   "new": "New game",
   "newsoon": "Coming soon",
   "shut": "Locked. I'm still building what's behind it.",
-  "name": "English"
+  "name": "English",
+  "wish": "Wishlist on Steam",
+  "wl": "Wishlist"
  },
  "ru": {
   "title": "What He Left | Короткий ретро-хоррор от Roma Norm",
@@ -57,7 +58,6 @@ const TEXT = {
   "l2": "«Найдите её.»",
   "cta": "Отойти",
   "soon": "Скоро в Steam",
-  "wish": "Добавить в вишлист",
   "look1": "Это твоя гостиная. Запомни её.",
   "look2": "Та же квартира, другая сторона. Запоминай.",
   "look3": "Спальня. Тут сложнее.",
@@ -99,7 +99,9 @@ const TEXT = {
   "new": "Новая игра",
   "newsoon": "Скоро выйдет",
   "shut": "Закрыто. Я ещё строю то, что за ней.",
-  "name": "Русский"
+  "name": "Русский",
+  "wish": "Добавить в вишлист",
+  "wl": "В вишлист"
  },
  "uk": {
   "title": "What He Left | Короткий ретро-горор від Roma Norm",
@@ -108,7 +110,6 @@ const TEXT = {
   "l2": "«Знайдіть її.»",
   "cta": "Відійти",
   "soon": "Незабаром у Steam",
-  "wish": "Додати у бажане",
   "look1": "Це твоя вітальня. Запам'ятай її.",
   "look2": "Та сама квартира, інший бік. Запам'ятовуй.",
   "look3": "Спальня. Тут складніше.",
@@ -150,7 +151,9 @@ const TEXT = {
   "new": "Нова гра",
   "newsoon": "Незабаром",
   "shut": "Зачинено. Я ще будую те, що за ними.",
-  "name": "Українська"
+  "name": "Українська",
+  "wish": "Додати у бажане",
+  "wl": "У бажане"
  },
  "fr": {
   "title": "What He Left | Un court jeu d'horreur rétro par Roma Norm",
@@ -159,7 +162,6 @@ const TEXT = {
   "l2": "« Ensuite, trouvez-la. »",
   "cta": "S'éloigner",
   "soon": "Bientôt sur Steam",
-  "wish": "Ajouter à la liste de souhaits",
   "look1": "Voici ton salon. Mémorise-le.",
   "look2": "Même appartement, de l'autre côté. Mémorise.",
   "look3": "La chambre. Celle-ci est plus dure.",
@@ -201,7 +203,9 @@ const TEXT = {
   "new": "Nouveau jeu",
   "newsoon": "Bientôt",
   "shut": "Fermé. Je construis encore ce qu'il y a derrière.",
-  "name": "Français"
+  "name": "Français",
+  "wish": "Ajouter à la liste de souhaits",
+  "wl": "Wishlist"
  },
  "de": {
   "title": "What He Left | Ein kurzes Retro-Horrorspiel von Roma Norm",
@@ -210,7 +214,6 @@ const TEXT = {
   "l2": "„Dann finden Sie sie.“",
   "cta": "Weggehen",
   "soon": "Bald auf Steam",
-  "wish": "Auf die Wunschliste",
   "look1": "Das ist dein Wohnzimmer. Präg es dir ein.",
   "look2": "Dieselbe Wohnung, andere Seite. Präg sie dir ein.",
   "look3": "Das Schlafzimmer. Das hier ist schwerer.",
@@ -252,7 +255,9 @@ const TEXT = {
   "new": "Neues Spiel",
   "newsoon": "Kommt bald",
   "shut": "Abgeschlossen. Ich baue noch an dem, was dahinter ist.",
-  "name": "Deutsch"
+  "name": "Deutsch",
+  "wish": "Auf die Wunschliste",
+  "wl": "Wunschliste"
  },
  "es": {
   "title": "What He Left | Un juego corto de terror retro de Roma Norm",
@@ -261,7 +266,6 @@ const TEXT = {
   "l2": "«Luego encuéntrela.»",
   "cta": "Apartarse",
   "soon": "Próximamente en Steam",
-  "wish": "Añadir a deseados",
   "look1": "Este es tu salón. Memorízalo.",
   "look2": "El mismo piso, el otro lado. Memorízalo.",
   "look3": "El dormitorio. Este es más difícil.",
@@ -303,7 +307,9 @@ const TEXT = {
   "new": "Juego nuevo",
   "newsoon": "Próximamente",
   "shut": "Cerrada. Aún estoy construyendo lo que hay detrás.",
-  "name": "Español"
+  "name": "Español",
+  "wish": "Añadir a deseados",
+  "wl": "La quiero"
  },
  "pt": {
   "title": "What He Left | Um jogo curto de terror retrô de Roma Norm",
@@ -312,7 +318,6 @@ const TEXT = {
   "l2": "“Depois, encontre-a.”",
   "cta": "Afastar-se",
   "soon": "Em breve na Steam",
-  "wish": "Adicionar à lista de desejos",
   "look1": "Esta é a sua sala. Memorize.",
   "look2": "O mesmo apartamento, do outro lado. Memorize.",
   "look3": "O quarto. Este é mais difícil.",
@@ -354,7 +359,9 @@ const TEXT = {
   "new": "Jogo novo",
   "newsoon": "Em breve",
   "shut": "Trancada. Ainda estou construindo o que há atrás dela.",
-  "name": "Português"
+  "name": "Português",
+  "wish": "Adicionar à lista de desejos",
+  "wl": "Desejar"
  },
  "it": {
   "title": "What He Left | Un breve horror retrò di Roma Norm",
@@ -363,7 +370,6 @@ const TEXT = {
   "l2": "«Poi la trovi.»",
   "cta": "Allontanati",
   "soon": "Prossimamente su Steam",
-  "wish": "Aggiungi alla lista desideri",
   "look1": "Questo è il tuo soggiorno. Memorizzalo.",
   "look2": "Stesso appartamento, altro lato. Memorizzalo.",
   "look3": "La camera da letto. Questa è più difficile.",
@@ -405,7 +411,9 @@ const TEXT = {
   "new": "Nuovo gioco",
   "newsoon": "Prossimamente",
   "shut": "Chiusa. Sto ancora costruendo quello che c'è dietro.",
-  "name": "Italiano"
+  "name": "Italiano",
+  "wish": "Aggiungi alla lista desideri",
+  "wl": "Desidera"
  },
  "tr": {
   "title": "What He Left | Roma Norm'dan kısa bir retro korku oyunu",
@@ -414,7 +422,6 @@ const TEXT = {
   "l2": "“Sonra onu bulun.”",
   "cta": "Uzaklaş",
   "soon": "Yakında Steam'de",
-  "wish": "İstek listesine ekle",
   "look1": "Burası senin oturma odan. Aklında tut.",
   "look2": "Aynı daire, öbür taraf. Aklında tut.",
   "look3": "Yatak odası. Bu daha zor.",
@@ -456,7 +463,9 @@ const TEXT = {
   "new": "Yeni oyun",
   "newsoon": "Yakında",
   "shut": "Kilitli. Arkasındakini hâlâ yapıyorum.",
-  "name": "Türkçe"
+  "name": "Türkçe",
+  "wish": "İstek listesine ekle",
+  "wl": "İstek listesi"
  },
  "pl": {
   "title": "What He Left | Krótki retro horror od Roma Norm",
@@ -465,7 +474,6 @@ const TEXT = {
   "l2": "„Potem proszę ją znaleźć.”",
   "cta": "Odejdź",
   "soon": "Wkrótce na Steam",
-  "wish": "Dodaj do listy życzeń",
   "look1": "To twój salon. Zapamiętaj go.",
   "look2": "To samo mieszkanie, druga strona. Zapamiętaj.",
   "look3": "Sypialnia. Ta jest trudniejsza.",
@@ -507,7 +515,9 @@ const TEXT = {
   "new": "Nowa gra",
   "newsoon": "Wkrótce",
   "shut": "Zamknięte. Wciąż buduję to, co jest za nimi.",
-  "name": "Polski"
+  "name": "Polski",
+  "wish": "Dodaj do listy życzeń",
+  "wl": "Dodaj"
  },
  "zh": {
   "title": "What He Left | Roma Norm 制作的短篇复古恐怖游戏",
@@ -516,7 +526,6 @@ const TEXT = {
   "l2": "“然后找到它。”",
   "cta": "离开门口",
   "soon": "即将登陆 Steam",
-  "wish": "加入愿望单",
   "look1": "这是你的客厅。记住它。",
   "look2": "同一间公寓，另一侧。记住它。",
   "look3": "卧室。这一间更难。",
@@ -558,7 +567,9 @@ const TEXT = {
   "new": "新游戏",
   "newsoon": "即将推出",
   "shut": "锁着。门后的东西我还在做。",
-  "name": "简体中文"
+  "name": "简体中文",
+  "wish": "加入愿望单",
+  "wl": "愿望单"
  },
  "ja": {
   "title": "What He Left | Roma Norm による短編レトロホラー",
@@ -567,7 +578,6 @@ const TEXT = {
   "l2": "「それから、見つけてください」",
   "cta": "離れる",
   "soon": "Steamで近日公開",
-  "wish": "ウィッシュリストに追加",
   "look1": "ここはあなたのリビング。覚えておいて。",
   "look2": "同じ部屋の反対側。覚えておいて。",
   "look3": "寝室。ここは少し難しい。",
@@ -609,6 +619,8 @@ const TEXT = {
   "new": "新作ゲーム",
   "newsoon": "近日公開",
   "shut": "閉まっている。向こう側はまだ制作中。",
-  "name": "日本語"
+  "name": "日本語",
+  "wish": "ウィッシュリストに追加",
+  "wl": "ウィッシュリスト"
  }
 };
