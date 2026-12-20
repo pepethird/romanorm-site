@@ -49,7 +49,8 @@ const TEXT = {
   "shut": "Locked. I'm still building what's behind it.",
   "name": "English",
   "wish": "Wishlist on Steam",
-  "wl": "Wishlist"
+  "wl": "Wishlist",
+  "demo": "Free demo"
  },
  "ru": {
   "title": "What He Left | Короткий ретро-хоррор от Roma Norm",
@@ -101,7 +102,8 @@ const TEXT = {
   "shut": "Закрыто. Я ещё строю то, что за ней.",
   "name": "Русский",
   "wish": "Добавить в вишлист",
-  "wl": "В вишлист"
+  "wl": "В вишлист",
+  "demo": "Бесплатное демо"
  },
  "uk": {
   "title": "What He Left | Короткий ретро-горор від Roma Norm",
@@ -153,7 +155,8 @@ const TEXT = {
   "shut": "Зачинено. Я ще будую те, що за ними.",
   "name": "Українська",
   "wish": "Додати у бажане",
-  "wl": "У бажане"
+  "wl": "У бажане",
+  "demo": "Безкоштовне демо"
  },
  "fr": {
   "title": "What He Left | Un court jeu d'horreur rétro par Roma Norm",
@@ -205,7 +208,8 @@ const TEXT = {
   "shut": "Fermé. Je construis encore ce qu'il y a derrière.",
   "name": "Français",
   "wish": "Ajouter à la liste de souhaits",
-  "wl": "Wishlist"
+  "wl": "Wishlist",
+  "demo": "Démo gratuite"
  },
  "de": {
   "title": "What He Left | Ein kurzes Retro-Horrorspiel von Roma Norm",
@@ -257,7 +261,8 @@ const TEXT = {
   "shut": "Abgeschlossen. Ich baue noch an dem, was dahinter ist.",
   "name": "Deutsch",
   "wish": "Auf die Wunschliste",
-  "wl": "Wunschliste"
+  "wl": "Wunschliste",
+  "demo": "Gratis-Demo"
  },
  "es": {
   "title": "What He Left | Un juego corto de terror retro de Roma Norm",
@@ -309,7 +314,8 @@ const TEXT = {
   "shut": "Cerrada. Aún estoy construyendo lo que hay detrás.",
   "name": "Español",
   "wish": "Añadir a deseados",
-  "wl": "La quiero"
+  "wl": "La quiero",
+  "demo": "Demo gratis"
  },
  "pt": {
   "title": "What He Left | Um jogo curto de terror retrô de Roma Norm",
@@ -361,7 +367,8 @@ const TEXT = {
   "shut": "Trancada. Ainda estou construindo o que há atrás dela.",
   "name": "Português",
   "wish": "Adicionar à lista de desejos",
-  "wl": "Desejar"
+  "wl": "Desejar",
+  "demo": "Demo grátis"
  },
  "it": {
   "title": "What He Left | Un breve horror retrò di Roma Norm",
@@ -413,7 +420,8 @@ const TEXT = {
   "shut": "Chiusa. Sto ancora costruendo quello che c'è dietro.",
   "name": "Italiano",
   "wish": "Aggiungi alla lista desideri",
-  "wl": "Desidera"
+  "wl": "Desidera",
+  "demo": "Demo gratuita"
  },
  "tr": {
   "title": "What He Left | Roma Norm'dan kısa bir retro korku oyunu",
@@ -465,7 +473,8 @@ const TEXT = {
   "shut": "Kilitli. Arkasındakini hâlâ yapıyorum.",
   "name": "Türkçe",
   "wish": "İstek listesine ekle",
-  "wl": "İstek listesi"
+  "wl": "İstek listesi",
+  "demo": "Ücretsiz demo"
  },
  "pl": {
   "title": "What He Left | Krótki retro horror od Roma Norm",
@@ -517,7 +526,8 @@ const TEXT = {
   "shut": "Zamknięte. Wciąż buduję to, co jest za nimi.",
   "name": "Polski",
   "wish": "Dodaj do listy życzeń",
-  "wl": "Dodaj"
+  "wl": "Dodaj",
+  "demo": "Darmowe demo"
  },
  "zh": {
   "title": "What He Left | Roma Norm 制作的短篇复古恐怖游戏",
@@ -569,7 +579,8 @@ const TEXT = {
   "shut": "锁着。门后的东西我还在做。",
   "name": "简体中文",
   "wish": "加入愿望单",
-  "wl": "愿望单"
+  "wl": "愿望单",
+  "demo": "免费试玩版"
  },
  "ja": {
   "title": "What He Left | Roma Norm による短編レトロホラー",
@@ -621,6 +632,7 @@ const TEXT = {
   "shut": "閉まっている。向こう側はまだ制作中。",
   "name": "日本語",
   "wish": "ウィッシュリストに追加",
-  "wl": "ウィッシュリスト"
+  "wl": "ウィッシュリスト",
+  "demo": "無料デモ"
  }
 };
