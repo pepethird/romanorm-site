@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>Роман Скляренко · Геймдизайнер</title>
+<style>
+@font-face{font-family:PT;src:url(../font/ptsans-400.woff2)}
+@font-face{font-family:PT;src:url(../font/ptsans-700.woff2);font-weight:bold}
+*{box-sizing:border-box}
+:root{--accent:#ff8b49;--muted:#adaaa7;--line:#393738;color-scheme:dark}
+body{margin:auto;width:min(1140px,89%);background:#121213;color:#f7f3eb;font:18px/1.48 PT,Arial,sans-serif}
+header,footer,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:25px 0}
+header{border-bottom:1px solid var(--line)}
+.row{justify-content:flex-start}
+svg,b,small,a:hover{color:var(--accent)}
+a{color:inherit;text-underline-offset:5px;text-decoration-color:var(--accent)}
+header a,footer a{text-decoration:none}
+small,.mono,.bar,footer{font:13px/1.5 Menlo,monospace;letter-spacing:.045em}
+small,.mono{text-transform:uppercase}
+h1,h2,h3{font-family:Arial,sans-serif;line-height:1.04;letter-spacing:-.055em;margin:0}
+h1{font-size:clamp(48px,7.8vw,100px);margin:0 0 24px}
+h2{font-size:clamp(30px,3.8vw,48px);margin:14px 0 22px;text-wrap:balance}
+h3{font-size:27px}
+p{margin:0 0 15px;color:#d4d0ca}
+.intro{padding:clamp(38px,5vw,70px) 0}
+.intro p{max-width:780px;font-size:clamp(19px,1.8vw,24px);line-height:1.38;margin:0}
+.mono,.bar,footer{color:var(--muted)}
+section,article{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;padding:44px 0;border-top:1px solid var(--line)}
+article{align-items:center}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#080808}
+.main{display:block;width:100%;cursor:zoom-in;position:relative}
+.main:after{content:'⤢';position:absolute;bottom:10px;right:10px;background:#111b;color:white;padding:2px 9px;font-size:22px}
+.bar{margin-top:12px}
+.bar button{width:15%;opacity:.6}
+.bar button[aria-current=true],.bar button:hover{opacity:1;outline:2px solid var(--accent);outline-offset:2px}
+.bar span{margin-left:auto}
+dialog{background:transparent;color:white;border:0;width:min(96vw,1600px);max-width:98vw;padding:10px}
+dialog::backdrop{background:#050506f5}
+dialog img{max-height:78vh}
+dialog button{font-size:27px;min-width:44px;min-height:44px}
+button:hover{color:var(--accent)}
+section{grid-template-columns:1fr 1fr}
+section p{margin:12px 0 20px}
+footer{border-top:1px solid var(--line)}
+@media(max-width:800px){
+article,section{grid-template-columns:1fr;gap:26px;padding:32px 0}
+header,footer{flex-wrap:wrap;font-size:16px}
+.mono,footer,small{font-size:11px}
+header .mono{font-size:0}header .mono:after{content:'Game Designer';font-size:11px}
+h1{font-size:clamp(46px,10vw,76px)}
+section{gap:0}
+}
+@media print{body{width:100%;font-size:13px;background:white;color:black}p,.intro p,small,.mono,footer{color:black;font-size:14px}article,section{break-inside:avoid;display:grid;grid-template-columns:1fr 1fr;padding:16px 0}h1{font-size:36px}h2,h3{font-size:21px}.bar,.main:after{display:none}.intro{padding:14px 0}}
+</style>
+<header>
+<div class="row"><svg width="35" height="32" viewBox="0 0 18 16" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 1h2v2h2v2h8V3h2V1h2v12h-2v2H3v-2H1Z"/><path fill="#121213" d="M4 8h2v3H4zm8 0h2v3h-2zm-4 3h2v1H8z"/></svg><span class="mono">Game Designer / Indie Developer</span></div>
+<a href="mailto:roma@romanorm.com">roma@romanorm.com <b>↗</b></a></header>
+<main>
+<div class="intro">
+<h1>Роман Скляренко<b>.</b></h1>
+<p>10 лет делал сайты и рекламные креативы на фрилансе. Придумывал настольные игры, а последние полгода делаю видеоигры в Godot</p>
+<p style="margin-top:14px">Больше всего люблю придумывать миры и решать, как дать игроку их почувствовать</p>
+<p style="margin-top:14px">Ещё у меня есть шортс-канал на 120 тысяч подписчиков. К геймдеву не относится но факт)</p>
+</div>
+<article>
+<div class="gallery" data-files="radia.webp|bridge.webp|signal.webp|decoder.webp|crew.webp" data-labels="Радиа за стеклом корабля|Рубка|Поиск сигнала|Дешифратор|Каюта экипажа"></div>
+<div><small>01 &nbsp; / &nbsp; Godot · 3D · 5 минут</small>
+<h2>Do You Speak Human?</h2>
+<p>Сделал для челленджа Mandragora. Ты один на корабле и кто-то повторяет твой сигнал бедствия</p>
+<p>Хотелось, чтобы с пришельцами можно было пообщаться буквально руками. Крутишь ручки приёмника, ловишь голос, несёшь кассету к дешифратору и собираешь из фигур сообщение</p>
+</div></article>
+<article>
+<div class="gallery" data-files="../img/s_tv.webp|../img/s_tisha.webp|../img/s_die_search.webp|../img/s_kiko_inferno.webp" data-labels="Тиша у телевизора|Кот в темноте|След на стене|Мини-игра"></div>
+<div><small>02 &nbsp; / &nbsp; Хоррор · От первого лица</small>
+<h2>What He Left</h2>
+<p>Мой первый самостоятельный проект для Steam. Семь ночей в квартире, кот Тиша и пять возможных концовок</p>
+<p>Здесь мне было интересно, как заставить игрока бояться обычных вещей. Каждую ночь незнакомец меняет одну вещь в квартире</p>
+<a href="https://store.steampowered.com/app/5838200/What_He_Left/" target="_blank" rel="noopener">Открыть в Steam <b>↗</b></a>
+</div></article>
+<article>
+<div class="gallery" data-files="likho2.jpg|likho4.jpg|likho7.jpg" data-labels="Карты и цель игры|Три места для эффектов|Состав колоды"></div>
+<div><small>03 &nbsp; / &nbsp; Настольная игра · 3–6 игроков</small>
+<h2>ЛИХО</h2>
+<p>Карточная потасовка на 20–40 минут. Можно договариваться, подставлять друзей и даже спасать соперника, если тебе это выгодно</p>
+<p>На столе всего три места. Твои щиты и усиления делят их с чужими проклятиями. Четвёртая карта вытесняет одну из прежних, так что иногда лучший способ избавиться от проклятия это сыграть ещё одну карту</p>
+<p>Для конкурса подготовил прототип, колоду, правила и разбор спорных ситуаций</p>
+<a href="likho.pdf" target="_blank" rel="noopener">Презентация игры <b>↗</b> <span class="mono">PDF · 4,4 МБ</span></a>
+</div></article>
+<section>
+<div><h3>Навыки</h3><p>Геймдизайн, прототипирование, нарратив, плейтесты, UI/UX, графический дизайн и видеомонтаж</p><h3>Инструменты</h3><p>Godot, Photoshop, Figma, Blender и ИИ-инструменты</p></div>
+<div><h3>Образование</h3><p>Высшее, информатика</p><h3>Языки</h3><p>Русский родной, английский средний<br>На английском комфортнее переписываться</p></div>
+</section>
+</main>
+<footer>Роман Скляренко · 27 лет · Россия<a href="mailto:roma@romanorm.com">roma@romanorm.com <b>↗</b></a></footer>
+<dialog aria-label="Просмотр изображений"><div class="row"><button aria-label="Назад">←</button><button aria-label="Дальше">→</button><span></span><button aria-label="Закрыть" style="margin-left:auto">×</button></div><img alt=""></dialog>
+<script>
+const modal=document.querySelector('dialog'),[prev,next,closeBtn]=modal.querySelectorAll('button')
+let move
+closeBtn.onclick=()=>modal.close()
+prev.onclick=()=>move(-1)
+next.onclick=()=>move(1)
+modal.onclick=e=>{if(e.target===modal)modal.close()}
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)}
+for(const gallery of document.querySelectorAll('.gallery')){
+ const files=gallery.dataset.files.split('|'),names=gallery.dataset.labels.split('|')
+ gallery.innerHTML='<button class="main"><img alt=""></button><div class="bar"><span></span></div>'
+ const main=gallery.firstChild,bar=gallery.lastChild
+ let index=0
+ const buttons=files.map((src,i)=>{
+ const b=document.createElement('button'),im=new Image()
+ im.src=src;im.alt=names[i];b.append(im);bar.insertBefore(b,bar.lastChild)
+ b.onclick=()=>select(i)
+ return b
+ })
+ function select(i){
+ index=(i+files.length)%files.length
+ main.firstChild.src=files[index];main.firstChild.alt=names[index]
+ main.setAttribute('aria-label','Увеличить. '+names[index])
+ buttons.forEach((b,j)=>b.setAttribute('aria-current',j===index))
+ bar.lastChild.textContent='0'+(index+1)+' / 0'+files.length
+ if(modal.open){
+ modal.querySelector('img').src=files[index]
+ modal.querySelector('img').alt=modal.querySelector('span').textContent=names[index]
+ }
+ }
+ main.onclick=()=>{move=d=>select(index+d);modal.showModal();move(0)}
+ select(0)
+}
+</script>
+</html>
